@@ -2,3 +2,43 @@
 ---
 
 @import "minimal-light-no-dark-mode";
+
+:root {
+  --accent-color: #0c8ba8;
+}
+
+body[data-theme="dark"] {
+  background: #16191c;
+  color: #e7edf1;
+}
+
+body[data-theme="dark"] a { color: #59c7df; }
+body[data-theme="dark"] h1, body[data-theme="dark"] h2, body[data-theme="dark"] h3 { color: #f4f7f9; }
+body[data-theme="dark"] .site-nav { border-color: #394147; }
+body[data-theme="dark"] .site-nav button { border-color: #8a979f; color: #e7edf1; }
+body[data-theme="dark"] .publications ol.bibliography li .links a.btn { border-color: #e7edf1; color: #e7edf1; }
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin: 0 0 2rem;
+  padding: 0 0 0.75rem;
+  border-bottom: 1px solid #d5dadd;
+  font-size: 0.95rem;
+}
+
+.site-nav button {
+  margin-left: auto;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+}
+
+.profile-meta { margin: 1rem 0; }
+
+.publications ol.bibliography li .teaser { object-fit: contain; }

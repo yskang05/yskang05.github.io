@@ -2,22 +2,37 @@
 layout: homepage
 ---
 
-## About Me
+<h2 id="about">About Me</h2>
 
-I am a Ph.D. student at ...
+I am a first-year Ph.D. student in Computer Science at the [University of Toronto](https://web.cs.toronto.edu/), supervised by [Prof. Florian Shkurti](https://www.cs.toronto.edu/~florian/). I am a member of the [Robot Vision and Learning Lab](https://rvl.cs.toronto.edu/). My research focuses on 3D computer vision and robot learning.
+
+I completed both my Bachelor's and Master's degrees in [Mechanical Engineering at KAIST](https://me.kaist.ac.kr/eng/main/main.html). I received my M.Sc. in the [Visual Intelligence Lab (VILAB)](https://vi.kaist.ac.kr/), under the supervision of [Prof. Kuk-Jin Yoon](https://sites.google.com/site/kjyoon/), where I worked on 3D vision and domain generalization for LiDAR perception.
+
+Previously, I was an AI Research Engineer at [VMONSTER](https://www.vmonster.io/), where I worked on real-time voice agents and audio-driven face generation models.
 
 ## Research Interests
 
-- **Computer Vision:** image recognition, image generation, video captioning
-- **Machine Learning:** meta-learning, incremental learning, transfer learning
+- 3D computer vision
+- Robot learning
 
 ## News
 
-- **[Feb. 2020]** Our paper about incremental learning is accepted to CVPR 2020.
-- **[Feb. 2020]** We will host the ACM Multimedia Asia 2020 conference in Singapore!
-- **[Sept. 2019]** Our paper about few-shot learning is accepted to NeurIPS 2019.
-- **[Mar. 2019]** Our paper about few-shot learning is accepted to CVPR 2019.
+- **[Sep. 2026]** 🎓 Starting my Ph.D. at the University of Toronto.
 
 {% include_relative _includes/publications.md %}
 
-{% include_relative _includes/services.md %}
+## Education
+
+- **Ph.D. in Computer Science**, University of Toronto, Sep. 2026 - Present
+- **M.S. in Mechanical Engineering**, KAIST, Mar. 2021 - Feb. 2023
+- **B.S. in Mechanical Engineering, minor in Electrical Engineering**, KAIST, Mar. 2016 - Feb. 2021
+
+## Experience
+
+- **AI Research Engineer**, VMONSTER, Jul. 2023 - Jun. 2026
+
+{% comment %}
+<h2 id="teaching">Teaching</h2>
+
+Teaching information will be updated soon.
+{% endcomment %}
